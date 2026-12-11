@@ -1,5 +1,7 @@
 # Gerador de Senhas (Python CLI)
 
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 Aplicação de linha de comando (CLI) desenvolvida em **Python puro** para gerar senhas seguras com `secrets` e `string`, configurar tamanho e conjuntos de caracteres, e validar a força de senhas existentes com feedback de critérios pendentes.
 
 ## Funcionalidades
@@ -44,3 +46,7 @@ gerador-de-senhas/
    ```bash
    python src/gerador_senhas.py
    ```
+
+## Licença
+
+Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
