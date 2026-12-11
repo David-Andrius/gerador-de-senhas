@@ -24,6 +24,7 @@ gerador-de-senhas/
 ├── src/
 │   └── gerador_senhas.py
 ├── .gitignore
+├── LICENSE
 └── README.md
 ```
 
