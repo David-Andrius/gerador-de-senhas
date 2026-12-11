@@ -44,12 +44,3 @@ gerador-de-senhas/
    ```bash
    python src/gerador_senhas.py
    ```
-
-## Gerando o executável localmente (PyInstaller)
-
-Caso queira compilar o `.exe` e compactar em `.zip` no Windows (PowerShell):
-
-```powershell
-pyinstaller --onefile --name gerador-de-senhas src/gerador_senhas.py
-Compress-Archive -Path dist\gerador-de-senhas.exe -DestinationPath dist\gerador-de-senhas-win64.zip -Force
-```
